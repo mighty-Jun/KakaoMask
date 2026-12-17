@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+dist/
+# 실행 중 생기는 파일 (설정에는 마지막으로 고른 창 제목이 들어간다)
+kakaomask_config.json
+kakaomask.log
+# 실제 대화 화면이 저장소에 들어가지 않게 이미지는 docs/ 것만 허용
+*.png
+*.jpg
+*.mp4
+!docs/*.png

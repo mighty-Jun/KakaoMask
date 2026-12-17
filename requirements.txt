@@ -1,0 +1,4 @@
+numpy==2.3.5
+opencv-contrib-python==4.10.0.84
+pillow==13.0.0
+windows-capture==2.0.1

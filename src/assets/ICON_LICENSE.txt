@@ -1,0 +1,7 @@
+kakaomask.ico
+
+원본: "Internet-group-chat.svg" - Tango! Desktop Project (Jakub Steiner 및 Tango 프로젝트 참여자)
+출처: https://commons.wikimedia.org/wiki/File:Internet-group-chat.svg
+라이선스: 퍼블릭 도메인 (Public domain) - 저작권자가 권리를 포기함. 출처 표기 의무 없음.
+
+500px PNG로 받아 16/24/32/48/64/128/256px 크기를 담은 .ico로 변환함 (2026-11-12).
